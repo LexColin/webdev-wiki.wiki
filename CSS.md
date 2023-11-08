@@ -1,0 +1,5 @@
+CSS staat voor "Cascading Style Sheets" en is een opmaaktaal die wordt gebruikt om de presentatie en de stijl van webpagina's te beheren. CSS maakt het mogelijk om de vormgeving van HTML-elementen, zoals tekst, afbeeldingen en lay-out, te definiëren zonder de inhoud van de webpagina zelf te wijzigen.
+
+Met CSS kun je verschillende stijleigenschappen van HTML-elementen aanpassen, zoals kleur, lettertype, grootte, marge, padding en achtergrond. Hierdoor kun je webpagina's visueel aantrekkelijk en consistent vormgeven. CSS-regels bestaan uit selectoren (die HTML-elementen aanwijzen) en declaraties (die de stijlkenmerken bevatten). 
+
+CSS is een essentieel onderdeel van webdesign en wordt vaak in combinatie met HTML gebruikt om webpagina's er aantrekkelijk en goed georganiseerd uit te laten zien. Het scheiden van de structuur (HTML) en de presentatie (CSS) van een webpagina maakt het gemakkelijker om ontwerpconsistentie te behouden en maakt het mogelijk om de stijl van een hele website met één enkele CSS-bestand te beheren.
