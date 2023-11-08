@@ -1,0 +1,5 @@
+HTML staat voor "HyperText Markup Language" en is de standaardtaal die wordt gebruikt om webpagina's te maken. Het is een opmaaktaal die wordt gebruikt om de structuur en inhoud van een webpagina te definiëren door middel van tekstuele tags. Deze tags vertellen de webbrowser hoe de inhoud van de pagina moet worden weergegeven, inclusief tekst, afbeeldingen, koppelingen en andere elementen.
+
+HTML bestaat uit een reeks elementen of tags, elk met een specifieke functie. Bijvoorbeeld, de "<p>" tag wordt gebruikt om paragrafen te definiëren, de "<a>" tag wordt gebruikt voor koppelingen, en de "<img>" tag wordt gebruikt voor afbeeldingen. Door HTML-code te schrijven, kun je de structuur en opmaak van een webpagina beheren en content op een gestructureerde manier presenteren.
+
+HTML is een fundamentele bouwsteen van het web en wordt meestal gecombineerd met andere webtechnologieën zoals CSS (Cascading Style Sheets) voor het stileren van de pagina en JavaScript voor interactieve functionaliteit. Samen vormen deze technologieën de basis voor het ontwerpen en ontwikkelen van moderne websites.
